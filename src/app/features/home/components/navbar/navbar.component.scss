@@ -1,0 +1,14 @@
+::ng-deep .p-menubar {
+  background-color: #0e7490 !important; /* Tailwind cyan-800 */
+}
+::ng-deep .p-avatar {
+  
+  width:3rem !important;
+  height: 3rem !important;
+}
+::ng-deep .p-menubar-mobile .p-menubar-button {
+  display: none !important;
+}
+::ng-deep .pi {
+  font-size: 1.3rem;
+}

@@ -1,1 +1,47 @@
 /* You can add global styles to this file, and also import other style files */
+@import "primeicons/primeicons.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* 🌍 Global font + direction (RTL if Arabic app) */
+html,
+body {
+  @apply font-sans bg-gray-50 text-gray-900;
+  direction: rtl; /* remove if your app is LTR */
+}
+
+/* 🌍 Form inputs (default style for all inputs) */
+input,
+textarea,
+select {
+  @apply w-full rounded-md border border-gray-300 focus:border-cyan-700 focus:ring focus:ring-cyan-200;
+}
+
+/* 🌍 Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-bold text-cyan-800;
+}
+
+/* 🌍 Buttons (default PrimeNG buttons) */
+.p-button {
+  @apply bg-cyan-800 hover:bg-cyan-900 text-white rounded-lg shadow-md;
+}
+
+/* 🌍 Tabs / Cards from PrimeNG */
+.p-tabview-nav li .p-tabview-nav-link {
+  @apply text-cyan-800 font-semibold;
+}
+
+.p-tabview .p-tabview-nav li.p-highlight .p-tabview-nav-link {
+  @apply bg-cyan-800 text-white rounded-t-lg;
+}
+
+.p-card {
+  @apply shadow-md rounded-2xl border border-gray-200;
+}

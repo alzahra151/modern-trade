@@ -1,0 +1,16 @@
+::ng-deep .p-tablist .p-tablist-tab-list {
+  display: flex;
+  width: 100%;
+}
+
+/* Force each tab (button) to take equal width */
+::ng-deep .p-tablist .p-tab {
+  flex: 1 1 50% !important;
+  text-align: center;
+
+ border-bottom-width: 4px !important;
+}
+::ng-deep .p-tablist  .p-tab-active{
+  @apply border-cyan-800;
+
+}
